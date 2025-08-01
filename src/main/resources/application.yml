@@ -1,0 +1,10 @@
+server:
+  port: 9452
+
+
+
+config:
+  robotUrl: http://localhost
+  quarkCookie: quark_cookie
+  quarkFileId: quark_file_id
+  pushPlusToken: push_plus_token
